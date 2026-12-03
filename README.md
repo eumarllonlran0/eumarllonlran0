@@ -2,60 +2,49 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8CC84B&center=true&vCenter=true&width=540&lines=Desenvolvedor+Backend+em+Forma%C3%A7%C3%A3o;JavaScript+%C2%B7+Node.js+%C2%B7+APIs+RESTful;Aprendendo+na+pr%C3%A1tica+com+projetos+reais" alt="Desenvolvedor Backend em Formação · JavaScript · Node.js · APIs RESTful" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Cybersecurity+Student+%C2%B7+Blue+Team;Linux+%C2%B7+Networking+%C2%B7+Python+%C2%B7+Bash;Learning+to+detect%2C+investigate%2C+and+respond" alt="Cybersecurity Student · Blue Team · Linux · Networking · Python · Bash" />
 
-**Desenvolvedor Backend em Formação** · Graduando em Engenharia de Software no **UNIPÊ** · João Pessoa, PB
+**Cybersecurity Student · Blue Team** · Software Engineering undergraduate at **UNIPÊ** · João Pessoa, PB, Brazil
 
 <a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://github.com/eumarllonlran0?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat-square&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/eumarllonlran0?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
 ---
 
-### 👨‍💻 Sobre mim
+### 🛡️ About me
 
-Sou graduando em Engenharia de Software e estou construindo minha carreira em **engenharia backend com JavaScript e Node.js**. Meu foco é o lado do servidor: regras de negócio, design de APIs RESTful, modelagem de dados, autenticação e deploy.
+I am a Software Engineering student building a career in **cybersecurity**, starting on the **Blue Team**: security monitoring, log analysis, threat detection, and incident response.
 
-Antes de migrar para o desenvolvimento de software, trabalhei com Linux, linha de comando, fundamentos de redes e scripts em Bash e Python. Essa base me dá uma visão prática de como as aplicações se comportam em ambientes de produção.
+Before moving into software, I worked with Linux, the command line, networking fundamentals, and Bash and Python scripting. That hands-on background is the foundation of my security studies.
 
-### 🧭 Trilha de aprendizado
+### 🧭 Career path
 
-| Etapa | Tecnologias | Status |
+| Stage | Focus | Status |
 | :-- | :-- | :-- |
-| 1. Fundamentos | JavaScript, lógica de programação, Git e GitHub | 🟢 Em andamento |
-| 2. Backend | Node.js, Express e APIs REST | 🔜 Próxima etapa |
-| 3. Banco de dados | PostgreSQL, SQL e Prisma | 🔜 Próxima etapa |
-| 4. Qualidade de código | TypeScript, testes automatizados e Docker | 🔜 Próxima etapa |
+| 1. Foundations | Networking, Linux, Python, and Bash | 🟢 In progress |
+| 2. Blue Team | SOC operations, SIEM, log analysis, and incident response | 🔜 Next |
+| 3. Red Team | Penetration testing and offensive security | 🎯 Long-term goal |
+| 4. Purple Team | Combining offense and defense to improve detection | 🎯 Long-term goal |
 
-HTML e CSS entram como complemento, para que eu entenda as aplicações de ponta a ponta.
-
-### 🛠️ Stack
+### 🛠️ Tools & technologies
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=js,nodejs,express,postgres,prisma,git,github,linux&theme=dark" alt="Foco em backend: JavaScript, Node.js, Express, PostgreSQL, Prisma, Git, GitHub, Linux" />
-<br>
-<img src="https://skillicons.dev/icons?i=ts,docker,vitest,bash,python,html,css,vscode&theme=dark" alt="Próximos passos e ferramentas complementares: TypeScript, Docker, Vitest, Bash, Python, HTML, CSS, VS Code" />
-<br>
-<sub>Acima: foco em backend · Abaixo: próximos passos e ferramentas complementares</sub>
+<img src="https://skillicons.dev/icons?i=linux,bash,python,postgres,git,github,vscode&theme=dark" alt="Linux, Bash, Python, PostgreSQL, Git, GitHub, VS Code" />
 </p>
 
-### 📂 Projetos
+### 📂 Projects
 
-| Projeto | Descrição | Tecnologias |
+| Project | Description | Technologies |
 | :-- | :-- | :-- |
-| [Faísca Orçamentos](https://github.com/eumarllonlran0/faisca-orcamentos) | Site de solicitação de orçamentos para eletricistas, com formulário em etapas e envio pelo WhatsApp (projeto em equipe) | HTML · CSS · JavaScript · Bootstrap |
-| [Formulário de Contato](https://github.com/eumarllonlran0/formulario-contato-faculdade) | Página de contato com validação acessível, máscara de telefone e modo escuro · [demonstração](https://eumarllonlran0.github.io/formulario-contato-faculdade/) | HTML · CSS · JavaScript |
+| [Contact Form](https://github.com/eumarllonlran0/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlran0.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
-🚧 **Em breve:** uma API REST de gerenciamento de tarefas com Node.js e Express, uma API com PostgreSQL usando o Prisma ORM, autenticação com JWT e uma aplicação full-stack com deploy via CI/CD.
+Security-focused projects and lab write-ups will be published here as I progress through my Blue Team studies.
 
-### 📌 No momento
+### 📌 Currently
 
-- 📚 Estudando os fundamentos de JavaScript e me preparando para o Node.js
-- 🛠️ Desenvolvendo projetos para praticar lógica e código limpo
-- 🤝 Aberto a oportunidades de estágio em desenvolvimento backend
-
----
-
-<div align="center"><sub>JavaScript no backend · Construindo projetos reais · Sempre aprendendo</sub></div>
+- 📚 Studying networking, Linux, and security fundamentals
+- 🛡️ Preparing for entry-level Blue Team and SOC roles
+- 🤝 Open to cybersecurity and SOC internship opportunities
