@@ -20,15 +20,15 @@ Sou estudante de Engenharia de Software na UNIPÊ e estou construindo minha carr
 
 Tenho base em **SQL e modelagem de bancos de dados relacionais** (PostgreSQL), **Python**, **Bash** e **Linux**, e estou aprofundando meus estudos em tratamento, organização e transformação de dados para gerar informação útil para a tomada de decisão.
 
-Estou em busca de uma oportunidade de **estágio em dados** (engenharia de dados, análise de dados ou BI).
+Estou em busca de uma oportunidade de **estágio em dados** (engenharia de dados, análise de dados ou inteligência de negócios).
 
 ## 🗺️ Trilha de estudos
 
 | Etapa | Temas | Status |
 |---|---|---|
 | **1. Fundamentos** | SQL, modelagem relacional, Python, Linux, Git | 🟢 Em andamento |
-| **2. Análise de dados** | pandas, estatística básica, visualização e dashboards | 🟡 Próxima etapa |
-| **3. Engenharia de dados** | ETL/ELT, data warehouse, orquestração de pipelines | 🟡 Próxima etapa |
+| **2. Análise de dados** | pandas, estatística básica, visualização de dados e painéis de indicadores | 🟡 Próxima etapa |
+| **3. Engenharia de dados** | ETL/ELT (extração, transformação e carga), armazém de dados e orquestração de fluxos de dados | 🟡 Próxima etapa |
 | **4. Escala e nuvem** | Processamento distribuído e serviços de dados em nuvem | 🔵 Meta de longo prazo |
 
 ## 🛠️ Tecnologias
@@ -44,7 +44,7 @@ Estou em busca de uma oportunidade de **estágio em dados** (engenharia de dados
 | **Banco de dados para sistema de gestão hoteleira** *(acadêmico)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL e DML. | SQL · PostgreSQL · brModelo |
 | [**Formulário de Contato**](https://github.com/eumarllonlrn/formulario-contato-faculdade) · [demonstração](https://eumarllonlrn.github.io/formulario-contato-faculdade/) | Página de contato acessível para uma faculdade fictícia, com validação nativa e mensagens de erro com ARIA. | HTML · CSS · JavaScript |
 
-> Projetos de dados (análises, pipelines e dashboards) serão publicados aqui conforme eu avanço na trilha.
+> Projetos de dados (análises, fluxos de dados e painéis de indicadores) serão publicados aqui conforme eu avanço na trilha.
 
 ## 📌 Atualmente
 
