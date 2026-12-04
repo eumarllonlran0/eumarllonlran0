@@ -2,49 +2,52 @@
 
 # Marllon Lorran
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Cybersecurity+Student+%C2%B7+Blue+Team;Linux+%C2%B7+Networking+%C2%B7+Python+%C2%B7+Bash;Learning+to+detect%2C+investigate%2C+and+respond" alt="Cybersecurity Student · Blue Team · Linux · Networking · Python · Bash" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Estudante%20de%20Engenharia%20de%20Software;Engenharia%20e%20An%C3%A1lise%20de%20Dados;SQL%20%C2%B7%20Python%20%C2%B7%20PostgreSQL%20%C2%B7%20Linux;Em%20busca%20de%20est%C3%A1gio%20em%20dados" alt="Estudante de Engenharia de Software com foco em Engenharia e Análise de Dados" />
 
-**Cybersecurity Student · Blue Team** · Software Engineering undergraduate at **UNIPÊ** · João Pessoa, PB, Brazil
+**Engenharia de Dados · Análise de Dados** · Graduando em Engenharia de Software na **UNIPÊ** · João Pessoa, PB
 
-<a href="https://www.linkedin.com/in/eumarllonlran0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:eumarllonlran0@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/eumarllonlran0?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eumarllonlrn/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:eumarllonlran0@gmail.com)
+[![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-181717?style=flat&logo=github&logoColor=white)](https://github.com/eumarllonlrn?tab=repositories)
 
 </div>
 
 ---
 
-### 🛡️ About me
+## 👨‍💻 Sobre mim
 
-I am a Software Engineering student building a career in **cybersecurity**, starting on the **Blue Team**: security monitoring, log analysis, threat detection, and incident response.
+Sou estudante de Engenharia de Software na UNIPÊ e estou construindo minha carreira na área de **dados**, com foco em **engenharia e análise de dados**.
 
-Before moving into software, I worked with Linux, the command line, networking fundamentals, and Bash and Python scripting. That hands-on background is the foundation of my security studies.
+Tenho base em **SQL e modelagem de bancos de dados relacionais** (PostgreSQL), **Python**, **Bash** e **Linux**, e estou aprofundando meus estudos em tratamento, organização e transformação de dados para gerar informação útil para a tomada de decisão.
 
-### 🧭 Career path
+Estou em busca de uma oportunidade de **estágio em dados** (engenharia de dados, análise de dados ou BI).
 
-| Stage | Focus | Status |
-| :-- | :-- | :-- |
-| 1. Foundations | Networking, Linux, Python, and Bash | 🟢 In progress |
-| 2. Blue Team | SOC operations, SIEM, log analysis, and incident response | 🔜 Next |
-| 3. Red Team | Penetration testing and offensive security | 🎯 Long-term goal |
-| 4. Purple Team | Combining offense and defense to improve detection | 🎯 Long-term goal |
+## 🗺️ Trilha de estudos
 
-### 🛠️ Tools & technologies
+| Etapa | Temas | Status |
+|---|---|---|
+| **1. Fundamentos** | SQL, modelagem relacional, Python, Linux, Git | 🟢 Em andamento |
+| **2. Análise de dados** | pandas, estatística básica, visualização e dashboards | 🟡 Próxima etapa |
+| **3. Engenharia de dados** | ETL/ELT, data warehouse, orquestração de pipelines | 🟡 Próxima etapa |
+| **4. Escala e nuvem** | Processamento distribuído e serviços de dados em nuvem | 🔵 Meta de longo prazo |
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,python,postgres,git,github,vscode&theme=dark" alt="Linux, Bash, Python, PostgreSQL, Git, GitHub, VS Code" />
+## 🛠️ Tecnologias
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,python,linux,bash,docker,git,github,vscode" alt="PostgreSQL, Python, Linux, Bash, Docker, Git, GitHub e VS Code" />
 </p>
 
-### 📂 Projects
+## 📂 Projetos
 
-| Project | Description | Technologies |
-| :-- | :-- | :-- |
-| [Contact Form](https://github.com/eumarllonlran0/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlran0.github.io/college-contact-form/) | HTML · CSS · JavaScript |
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| **Banco de dados para sistema de gestão hoteleira** *(acadêmico)* | Modelagem completa: diagrama ER, esquema relacional, dicionário de dados e scripts DDL e DML. | SQL · PostgreSQL · brModelo |
+| [**Formulário de Contato**](https://github.com/eumarllonlrn/formulario-contato-faculdade) · [demonstração](https://eumarllonlrn.github.io/formulario-contato-faculdade/) | Página de contato acessível para uma faculdade fictícia, com validação nativa e mensagens de erro com ARIA. | HTML · CSS · JavaScript |
 
-Security-focused projects and lab write-ups will be published here as I progress through my Blue Team studies.
+> Projetos de dados (análises, pipelines e dashboards) serão publicados aqui conforme eu avanço na trilha.
 
-### 📌 Currently
+## 📌 Atualmente
 
-- 📚 Studying networking, Linux, and security fundamentals
-- 🛡️ Preparing for entry-level Blue Team and SOC roles
-- 🤝 Open to cybersecurity and SOC internship opportunities
+- 📘 Estudando SQL avançado e Python para dados
+- 🐧 Praticando Linux e linha de comando no Fedora
+- 💼 Aberto a oportunidades de estágio em dados
