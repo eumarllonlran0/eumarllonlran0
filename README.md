@@ -18,7 +18,7 @@
 
 I am a Software Engineering student building a career in **cybersecurity**, starting on the **Blue Team**: security monitoring, log analysis, threat detection, and incident response.
 
-Before moving into software, I worked with Linux, the command line, networking fundamentals, and Bash and Python scripting. That hands-on background is the foundation of my security studies.
+My background includes hands-on practice with Linux, the command line, networking fundamentals, and Bash and Python scripting. That foundation supports my security studies.
 
 ### 🧭 Career path
 
@@ -39,6 +39,7 @@ Before moving into software, I worked with Linux, the command line, networking f
 
 | Project | Description | Technologies |
 | :-- | :-- | :-- |
+| **Hotel management system database** *(academic)* | End-to-end database design: ER diagram, relational schema, data dictionary, and DDL/DML scripts | SQL · PostgreSQL · brModelo |
 | [Contact Form](https://github.com/eumarllonlrn/college-contact-form) | Accessible contact page with native validation, a phone mask, and automatic dark mode · [live demo](https://eumarllonlrn.github.io/college-contact-form/) | HTML · CSS · JavaScript |
 
 Security-focused projects and lab write-ups will be published here as I progress through my Blue Team studies.
